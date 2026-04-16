@@ -1,0 +1,75 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "F:\\Work\\Fall 2025\\Blockchain and Cryptocurrencies\\Assignment 3\\my-supplychain-dapp\\core\\contracts\\Lock.sol": {
+      "lastModificationDate": 1763801608624,
+      "contentHash": "ba914e7a4fdf61e278ac86d7be240d67",
+      "sourceName": "contracts/Lock.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "Lock"
+      ]
+    },
+    "F:\\Work\\Fall 2025\\Blockchain and Cryptocurrencies\\Assignment 3\\my-supplychain-dapp\\core\\contracts\\farisali_supplychain.sol": {
+      "lastModificationDate": 1764169874135,
+      "contentHash": "a5839c9fff9bbdaaf208244c733a51e3",
+      "sourceName": "contracts/farisali_supplychain.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "FarisAliSupplyChain"
+      ]
+    }
+  }
+}
